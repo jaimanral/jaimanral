@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**jaimanral/jaimanral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Jai, a coding enthusiast exploring Python, JavaScript, and SQL.  
+I enjoy building small projects, solving problems, and learning new programming techniques.
 
-Here are some ideas to get you started:
+### 🛠️ Languages and Tools
+- Python
+- JavaScript
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Featured Projects
+- Python scripts for automation and data processing
+- Data analysis notebooks with insights and visualizations
+- Small JavaScript projects like calculators and to-do apps
+- SQL query examples
+
+### ⚡ Fun fact
+I enjoy exploring coding challenges and experimenting with new technologies in small, practical projects.
